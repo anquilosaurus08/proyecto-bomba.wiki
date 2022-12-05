@@ -1,0 +1,3 @@
+En esta semana tuvimos menos tiempo de trabajo debido a las presentaciones de avances, por lo que solamente logramos que incorporar el seguidor de lineas a el código que le da las instrucciones que permiten que el duckiebot se mueva una vez obtenida la ruta más corta, de esta forma el duckiebot puede desplazarse sin salirse del camino. 
+
+Para lograr esto colocamos parte del código del seguidor de lineas en el 
